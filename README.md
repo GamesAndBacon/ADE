@@ -34,13 +34,31 @@ It's for any project you can lay out: an app, a website, a game, a shop.
 | Green bar | The AI is working on it |
 | Lock | It can't be changed from here |
 
+## Pick your AI
+
+ADE works with several AIs, and each chat can use a different one. You bring your own account or key.
+
+| AI | What you need |
+|---|---|
+| [Claude Code](https://claude.com/claude-code) | A Claude plan |
+| [Codex](https://github.com/openai/codex) | A ChatGPT plan or an OpenAI API key |
+| [GitHub Copilot](https://github.com/github/copilot-cli) | A Copilot plan |
+| [Gemini](https://github.com/google-gemini/gemini-cli) | A Gemini API key |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | An API key |
+| [OpenCode](https://github.com/anomalyco/opencode) | Models from many makers, with your own key. Some are free. |
+
+Claude Code is installed separately. ADE downloads the others when you pick them, and they need [Node.js](https://nodejs.org) on your PC.
+
+**Coming soon:** easy setup for models that run on your own PC, with Ollama or LM Studio.
+
 ## Get started
 
-You need **Windows 10 or 11** and [**Claude Code**](https://claude.com/claude-code) with your own Claude plan.
+You need **Windows 10 or 11** and an AI (see [Pick your AI](#pick-your-ai)).
 
 1. Download `ADE_Installer.exe` from [Releases](https://github.com/GamesAndBacon/ADE/releases) and run it.
 2. Open a folder, or start with an empty map.
-3. Add a container, give it a name, and tell the AI what you want.
+3. Pick your AI below the chat box.
+4. Add a container, give it a name, and tell the AI what you want.
 
 ADE isn't signed yet, so Windows may show a warning when you open the installer.
 
@@ -53,7 +71,7 @@ ADE isn't signed yet, so Windows may show a warning when you open the installer.
 | Window | [Tauri](https://tauri.app) and Microsoft WebView2 |
 | Engine | [Rust](https://www.rust-lang.org) |
 | Interface | [React](https://react.dev), TypeScript and [React Flow](https://reactflow.dev) |
-| AI | [Claude Code](https://claude.com/claude-code), on your own PC with your own account |
+| AI | Your choice: Claude, Codex, Copilot, Gemini, Qwen or OpenCode |
 | Connecting PCs | [iroh](https://www.iroh.computer) |
 | Speech to text | [whisper.cpp](https://github.com/ggml-org/whisper.cpp), on your own PC |
 
