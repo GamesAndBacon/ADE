@@ -2,7 +2,7 @@
 
 <p align="center"><b>Lay your project out like a mind map. Your AI reads it, answers on it and builds it with you.</b></p>
 
-<p align="center"><a href="https://github.com/GamesAndBacon/ADE/releases"><b>Download for Windows</b></a> (first version coming soon)</p>
+<p align="center"><a href="https://github.com/GamesAndBacon/ADE/releases/latest"><b>Download for Windows</b></a></p>
 
 ## How it works
 
@@ -46,18 +46,17 @@ ADE works with several AIs, and each chat can use a different one. You bring you
 | [Gemini](https://github.com/google-gemini/gemini-cli) | A Gemini API key |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | An API key |
 | [OpenCode](https://github.com/anomalyco/opencode) | Models from many makers, with your own key. Some are free. |
+| Models on your own PC | [Ollama](https://ollama.com) or [LM Studio](https://lmstudio.ai), and a PC that can run them |
 
-Claude Code is installed separately. ADE downloads the others when you pick them, and they need [Node.js](https://nodejs.org) on your PC.
-
-**Coming soon:** easy setup for models that run on your own PC, with Ollama or LM Studio.
+Claude Code is installed separately. ADE downloads what the others need when you pick them. They're new in ADE and less tried than Claude.
 
 ## Get started
 
 You need **Windows 10 or 11** and an AI (see [Pick your AI](#pick-your-ai)).
 
-1. Download `ADE_Installer.exe` from [Releases](https://github.com/GamesAndBacon/ADE/releases) and run it.
+1. Download `ADE_Installer.exe` from the [latest release](https://github.com/GamesAndBacon/ADE/releases/latest) and run it.
 2. Open a folder, or start with an empty map.
-3. Pick your AI below the chat box.
+3. Pick your AI in Settings, under AI.
 4. Add a container, give it a name, and tell the AI what you want.
 
 ADE isn't signed yet, so Windows may show a warning when you open the installer.
@@ -71,11 +70,11 @@ ADE isn't signed yet, so Windows may show a warning when you open the installer.
 | Window | [Tauri](https://tauri.app) and Microsoft WebView2 |
 | Engine | [Rust](https://www.rust-lang.org) |
 | Interface | [React](https://react.dev), TypeScript and [React Flow](https://reactflow.dev) |
-| AI | Your choice: Claude, Codex, Copilot, Gemini, Qwen or OpenCode |
+| AI | Your choice: Claude, Codex, Copilot, Gemini, Qwen, OpenCode or a model on your PC |
 | Connecting PCs | [iroh](https://www.iroh.computer) |
 | Speech to text | [whisper.cpp](https://github.com/ggml-org/whisper.cpp), on your own PC |
 
-The core is small. The extras are modules that you can switch on, switch off or write yourself.
+The core is small. The extras are add-ons that you can switch on, switch off or write yourself.
 
 ---
 
