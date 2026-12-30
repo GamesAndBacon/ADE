@@ -2,7 +2,7 @@
 
 <p align="center"><b>Lay your project out like a mind map. Your AI reads it, answers on it and builds it with you.</b></p>
 
-<p align="center"><a href="https://github.com/GamesAndBacon/ADE/releases/latest"><b>Download for Windows</b></a></p>
+<p align="center"><a href="https://github.com/GamesAndBacon/ADE/releases/latest/download/ADE_Installer.exe"><b>Download for Windows</b></a> · <a href="https://github.com/GamesAndBacon/ADE/releases/latest">What's new</a></p>
 
 ## How it works
 
