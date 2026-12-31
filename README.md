@@ -2,7 +2,7 @@
 
 <p align="center"><b>Lay your project out like a mind map. Your AI reads it, answers on it and builds it with you.</b></p>
 
-<p align="center"><a href="https://github.com/GamesAndBacon/ADE/releases/latest/download/ADE_Installer.exe"><b>Download for Windows</b></a> · <a href="https://github.com/GamesAndBacon/ADE/releases/latest">What's new</a></p>
+<p align="center"><a href="https://github.com/GamesAndBacon/ADE/releases/latest/download/ADE_Installer.exe"><b>Download for Windows</b></a> · <a href="https://github.com/GamesAndBacon/ADE/releases/latest/download/ADE_Android.apk"><b>Android app</b></a> · <a href="https://github.com/GamesAndBacon/ADE/releases/latest">What's new</a></p>
 
 ## How it works
 
@@ -63,15 +63,28 @@ ADE isn't signed yet, so Windows may show a warning when you open the installer.
 
 **Updating:** download the newer installer and run it. Your chats, settings and projects stay.
 
+## On your phone
+
+![The map in the Android app](images/phone.png)
+
+The Android app connects to ADE on your PC. Follow your chats, answer ADE, change the map and add pictures, links and notes.
+
+1. Open [ADE_Android.apk](https://github.com/GamesAndBacon/ADE/releases/latest/download/ADE_Android.apk) on your phone and allow the installation. You need Android 8 or newer.
+2. On your PC, open Settings, Phones, and choose "Connect a phone".
+3. Scan the code with the app, then say yes on your PC.
+
+ADE on your PC has to be open. The phone can't unlock anything or open files on your PC.
+
 ## What it's made from
 
 | Part | Made with |
 |---|---|
 | Window | [Tauri](https://tauri.app) and Microsoft WebView2 |
+| Android app | [Tauri](https://tauri.app) |
 | Engine | [Rust](https://www.rust-lang.org) |
 | Interface | [React](https://react.dev), TypeScript and [React Flow](https://reactflow.dev) |
 | AI | Your choice: Claude, Codex, Copilot, Gemini, Qwen, OpenCode or a model on your PC |
-| Connecting PCs | [iroh](https://www.iroh.computer) |
+| Connecting PCs and phones | [iroh](https://www.iroh.computer) |
 | Speech to text | [whisper.cpp](https://github.com/ggml-org/whisper.cpp), on your own PC |
 
 The core is small. The extras are add-ons that you can switch on, switch off or write yourself.
