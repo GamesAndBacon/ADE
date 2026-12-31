@@ -85,7 +85,7 @@ ADE on your PC has to be open. The phone can't unlock anything or open files on 
 | Interface | [React](https://react.dev), TypeScript and [React Flow](https://reactflow.dev) |
 | AI | Your choice: Claude, Codex, Copilot, Gemini, Qwen, OpenCode or a model on your PC |
 | Connecting PCs and phones | [iroh](https://www.iroh.computer) |
-| Speech to text | [whisper.cpp](https://github.com/ggml-org/whisper.cpp), on your own PC |
+| Speech to text | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) with [Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) by NVIDIA, on your own PC |
 
 The core is small. The extras are add-ons that you can switch on, switch off or write yourself.
 
