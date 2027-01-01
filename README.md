@@ -14,7 +14,7 @@ AI can write a lot of code, but it's hard to see what it's doing, and it can mis
 
 - **Planning.** Start with an empty map and put your idea on it.
 - **Building.** Ask for something on any part. The AI works on the real files behind it.
-- **Staying in control.** See what it's doing and what it only guessed. Lock what it mustn't touch.
+- **Staying in control.** See what it's doing and what it only guessed. Pick how much it may do by itself, and mark what it should leave alone.
 - **Doing several things at once.** Run several chats, also in different projects.
 - **Working together.** Invite someone to your map, with their own AI, and choose what they can change.
 
@@ -32,7 +32,8 @@ It's for any project you can lay out: an app, a website, a game, a shop.
 | Dashed outline | The AI's guess, until you keep it |
 | Arrow | Data goes this way |
 | Green bar | The AI is working on it |
-| Lock | It can't be changed from here |
+| Lock | It stays in this place on the map |
+| Hand | The AI leaves this as it is |
 
 ## Pick your AI
 
@@ -73,7 +74,7 @@ The Android app connects to ADE on your PC. Follow your chats, answer ADE, chang
 2. On your PC, open Settings, Phones, and choose "Connect a phone".
 3. Scan the code with the app, then say yes on your PC.
 
-ADE on your PC has to be open. The phone can't unlock anything or open files on your PC.
+ADE on your PC has to be open. The phone can't open files on your PC.
 
 ## What it's made from
 
